@@ -1,1 +1,1 @@
-# algoritma-dan-pemrograman
+praktikum-mandiri
